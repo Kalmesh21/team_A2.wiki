@@ -1,27 +1,27 @@
-# motor selection:
+# Motor selection:
 
 
 
 
 
-# mass calculation:
+# Mass calculation:
 
 
 
 
 
-# masss of x axis supporter(Mx)
+# Mass of Cardsheet Roller:
 
 
 
 
-# 2.mass of rods
+# 2.Mass of pulley: 
 
 
 
 
 
-# 3. mass of linear bearings
+# 3. Mass of Belt:
 
 
 

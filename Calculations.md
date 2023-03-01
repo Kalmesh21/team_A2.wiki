@@ -6,22 +6,18 @@
 
 # Mass calculation:
 
+   1.Mass of Cardsheet Roller:
 
 
 
 
-# Mass of Cardsheet Roller:
-
-
-
-
-# 2.Mass of pulley: 
+  2.Mass of pulley: 
 
 
 
 
 
-# 3. Mass of Belt:
+  3. Mass of Belt:
 
 
 
@@ -51,12 +47,12 @@
 
 
 
-|slno.|component|quantity|voltage(v)|current(ma)|current calculation|
+|Slno.|Component|Quantity|Voltage(v)|Current(ma)|Current calculation|
 |-----|---------|--------|-------|---------|-------|
-|1|arduino|1|5|250|(1x250x1.5)=375mA|
+|1|Arduino|1|5|250|(1x250x1.5)=375mA|
 |2| | | | | |
 |3| | | | | | 
-# Since the voltage and current for a servo motor and arduino are coming from connected pc .Thus we can ignore them while taking a power supply.
+# Since the voltage and current for  arduino is coming from connected pc .Thus we can ignore them while taking a power supply.
 
 # Required power adapter 1 is : 1350mA @ 5V
 

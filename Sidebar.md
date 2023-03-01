@@ -26,12 +26,12 @@
 
 
 
-# * force of sevo motor
 
 
 
 
-# mass of penholder:
+
+
 
 
 

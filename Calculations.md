@@ -1,4 +1,4 @@
-# Motor selection:
+# Motor selection
 
 
 
@@ -6,18 +6,18 @@
 
 # Mass calculation:
 
-   1.Mass of Cardsheet Roller:
+   1.Mass of Cardsheet Roller: 0.5 kg
 
 
 
 
-  2.Mass of pulley: 
+  2.Mass of pulley: 0.25kg
 
 
 
 
 
-  3. Mass of Belt:
+  3. Mass of Belt:o.15kg
 
 
 
@@ -34,19 +34,32 @@
 
 
 # Force calculation:
+M=0.0121kg
+F=mxg
+0.11858n/m
 
 
 
 
 
-
-
-# Torque calculation:
+# Torque calculation: 
+d=1.188<br>
+v=10.3399 <br>
+Torque=fxr<br>
+Torque=1.1858 nm<br>
 
 
 
 
 # Power adapter calcuations
+weight of the  motor =30kg
+2dc motor=12,300<br>
+300x2=600ma<br>
+factor of safety=1.5<br>
+600x1.5=900ua<br>
+=1.0a<br>
+=12v <br>
+wehave to use 12v adapter
 |Slno.|Component|Quantity|Voltage(v)|Current(ma)|Current calculation|
 |-----|---------|--------|-------|---------|-------|
 |1|Arduino|1|5|250|(1x250x1.5)=375mA|
